@@ -21,6 +21,7 @@
 .shot:first-child{transform:translateY(4px) rotate(-8deg)}
 .shot:last-child{transform:translateY(4px) rotate(8deg)}
 .shot:hover,.shot:focus-visible{z-index:2}dialog{max-width:94vw;max-height:95vh;padding:15px;border:2px solid #302b43;border-radius:16px;background:#fff9e9;color:#302b43}dialog::backdrop{background:#211d32c9}dialog img{display:block;max-height:68vh;max-width:100%;margin:auto}dialog header{display:flex;align-items:center;justify-content:flex-end;gap:20px}dialog button{cursor:pointer;padding:6px 12px}dialog p{margin-bottom:0}@media(max-width:720px){.showcase{grid-template-columns:1fr;gap:0}}
+.footer-inner,.footer-links{flex-wrap:wrap}.footer-links{display:flex;gap:10px 24px}
 </style>
 </head>
 <body>
@@ -41,7 +42,16 @@
 </div></section>
 <section class="about section" id="about"><div class="container about-grid"><div><p class="section-kicker">BEHIND THE GAMES</p><h2>About the developer</h2></div><div class="about-copy"><p>I'm an independent developer. This is where I share the games I make, from early ideas to playable builds.</p><p>I like puzzles with simple controls that give you a reason to think before your next move.</p></div></div></section>
 <section class="container section" id="contact"><p class="section-kicker">PLAYER SUPPORT</p><h2>How was your game?</h2><p class="section-intro">Send me your feedback by email. If something went wrong, include the game name, your device model, what happened, and a screenshot.</p><a class="secondary-btn" href="mailto:kalidasthambirajah@gmail.com">Email the developer ↗</a></section>
-</main><footer class="site-footer"><div class="container footer-inner"><span>© My Puzzle Games · Indie Game Portfolio</span><a href="app-ads.txt">app-ads.txt</a></div></footer>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© My Puzzle Games · Indie Game Portfolio</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="privacy.html">Armor Jam Privacy Policy</a>
+      <a href="app-ads.txt">app-ads.txt</a>
+    </nav>
+  </div>
+</footer>
 <dialog id="viewer" aria-label="Screenshot preview">
   <header><form method="dialog"><button aria-label="Close preview">×</button></form></header>
   <img alt="">
